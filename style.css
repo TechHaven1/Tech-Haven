@@ -1,0 +1,9 @@
+body { font-family: sans-serif; margin: 0; background-color: #f4f4f4; }
+header { background: #222; color: #25D366; text-align: center; padding: 30px; }
+.container { padding: 20px; }
+.info-card { background: white; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.card { background: white; padding: 15px; border-radius: 10px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.card img { width: 100px; }
+.price { color: green; font-weight: bold; font-size: 1.2rem; }
+.wa-btn { display: block; background: #25D366; color: white; text-decoration: none; padding: 10px; border-radius: 5px; margin-top: 10px; }
