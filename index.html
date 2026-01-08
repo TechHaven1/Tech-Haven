@@ -3,39 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech Haven - बेस्ट मोबाइल शॉप</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Tech Haven - बेस्ट मोबाइल शॉप अमरिया</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .container {
+            padding: 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+        .hero {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .hero h2 { color: #1e3c72; margin-top: 0; }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .service-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border-bottom: 4px solid #1e3c72;
+            transition: 0.3s;
+        }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-card h3 { font-size: 1.1rem; margin: 10px 0; }
+        .contact-btn {
+            background: #25d366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+        .footer {
+            background: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+        }
+        .address { font-size: 0.9rem; margin-top: 10px; opacity: 0.9; }
+    </style>
 </head>
 <body>
 
-    <header>
-        <h1>📱 Tech Haven</h1>
-        <p>Airtel Tower के पास, अमरिया, पीलीभीत</p>
-    </header>
+<header>
+    <h1>📱 Tech Haven</h1>
+    <p>आपका भरोसेमंद मोबाइल पार्टनर</p>
+</header>
 
-    <div class="container">
-        <div class="info-card">
-            <h3>हमारी दुकान पर आपका स्वागत है</h3>
-            <p>संपर्क करें: 8859634699</p>
+<div class="container">
+    <div class="hero">
+        <h2>स्वागत है आपका! ✨</h2>
+        <p>अमरिया में सबसे कम दाम और बेहतरीन सर्विस के लिए आज ही आएं।</p>
+    </div>
+
+    <div class="services">
+        <div class="service-card">
+            <h3>नया मोबाइल 📱</h3>
+            <p>सभी ब्रांड उपलब्ध</p>
         </div>
-
-        <div class="grid">
-            <div class="card">
-                <img src="https://img.icons8.com/fluency/144/iphone-14-pro.png" alt="iPhone">
-                <h3>iPhone 15</h3>
-                <p class="price">₹67,500</p>
-                <a href="https://wa.me/918859634699?text=नमस्ते%20Tech%20Haven" class="wa-btn">WhatsApp करें</a>
-            </div>
-
-            <div class="card">
-                <img src="https://img.icons8.com/fluency/144/samsung-galaxy-s22-ultra.png" alt="Samsung">
-                <h3>Samsung S24</h3>
-                <p class="price">₹72,999</p>
-                <a href="https://wa.me/918859634699?text=नमस्ते%20Tech%20Haven" class="wa-btn">WhatsApp करें</a>
-            </div>
+        <div class="service-card">
+            <h3>फास्ट रिपेयरिंग 🛠️</h3>
+            <p>तुरंत समाधान</p>
+        </div>
+        <div class="service-card">
+            <h3>एक्सेसरीज 🎧</h3>
+            <p>कवर और ग्लास</p>
+        </div>
+        <div class="service-card">
+            <h3>पुराना मोबाइल ♻️</h3>
+            <p>बेस्ट एक्सचेंज रेट</p>
         </div>
     </div>
+
+    <div style="text-align: center;">
+        <p>रेट या किसी भी जानकारी के लिए WhatsApp करें:</p>
+        <a href="https://wa.me/918859634699?text=Hello%20Tech%20Haven,%20mujhe%20detail%20chahiye" class="contact-btn">
+            WhatsApp करें 💬
+        </a>
+    </div>
+</div>
+
+<div class="footer">
+    <strong>📞 संपर्क: 8859634699</strong>
+    <div class="address">
+        📍 पता: एयरटेल टावर के पास, अमरिया, पीलीभीत (U.P.)
+    </div>
+    <p style="font-size: 0.7rem; margin-top: 20px; opacity: 0.6;">© 2026 Tech Haven. All Rights Reserved.</p>
+</div>
 
 </body>
 </html>
